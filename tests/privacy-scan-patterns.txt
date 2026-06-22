@@ -1,0 +1,7 @@
+/Users/(?!example\b)[A-Za-z0-9._-]+
+/home/(?!example\b)[A-Za-z0-9._-]+
+/Volumes/[A-Za-z0-9._ -]+
+telegram:[0-9]+
+browser-profiles/[A-Za-z0-9._-]+
+https://www.notion.so/[0-9a-f]{32}
+[0-9a-f]{8}[0-9a-f]{4}[0-9a-f]{4}[0-9a-f]{4}[0-9a-f]{12}
